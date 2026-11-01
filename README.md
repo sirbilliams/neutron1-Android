@@ -48,6 +48,13 @@ the Negatron app: [docs/controls.md](docs/controls.md).
 
 The log is at `Android/data/com.sirbilliams.neutron1/files/omt-log.txt` (also Test → Share log).
 
+## Sharing the game files
+
+The app shares your installed game files, read-only, with other sirbilliams apps signed with the same
+key (for example Negatron Arena, which can import from here instead of an `.iso`). It does this through
+a content provider guarded by the signature permission `com.sirbilliams.permission.READ_GAME_FILES`, so
+no other app can read them.
+
 ## Credits and legal
 
 **Jimmy Neutron: Boy Genius Recomp** by **sirbilliams**.
