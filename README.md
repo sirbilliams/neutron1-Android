@@ -51,9 +51,9 @@ The log is at `Android/data/com.sirbilliams.neutron1/files/omt-log.txt` (also Te
 ## Sharing the game files
 
 The app shares your installed game files, read-only, with other sirbilliams apps signed with the same
-key (for example Negatron Arena, which can import from here instead of an `.iso`). It does this through
-a content provider guarded by the signature permission `com.sirbilliams.neutron1.permission.READ_GAME_FILES` (same key, or the known signer Negatron Arena), so
-no other app can read them (only apps signed with the same key, or Negatron Arena's release key via Android 12+ `knownSigner`).
+key (for example Neutron Arena, which can import from here instead of an `.iso`). It does this through
+a content provider guarded by the signature permission `com.sirbilliams.neutron1.permission.READ_GAME_FILES` (same key, or the known signer Neutron Arena), so
+no other app can read them (only apps signed with the same key, or Neutron Arena's release key via Android 12+ `knownSigner`).
 
 ## Credits and legal
 
